@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jephthah Olakanmi — Social Media Manager & Website Designer</title>
+<meta name="description" content="Jephthah Olakanmi is a social media manager and website designer (remote, Nigeria) running TikTok and Instagram content for brands — planning, captions, scheduling, community and analytics-led creative decisions.">
+<style>
+:root{--ink:#141310;--paper:#faf7f0;--accent:#e4572e;--accent2:#14532d;--muted:#5c574d;--card:#fff;--line:#e7dfd0;--slot:#fff7e0;--slotline:#d9a400}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{position:sticky;top:0;background:rgba(250,247,240,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:10}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:12px}
+.logo{font-weight:800;letter-spacing:-.02em;font-size:1.05rem;color:var(--ink)}
+.logo span{color:var(--accent)}
+.nav nav{display:none;gap:22px;font-size:.92rem}
+.nav nav a{color:var(--ink);font-weight:600}
+.btn{display:inline-block;background:var(--ink);color:#fff;padding:11px 20px;border-radius:999px;font-weight:700;font-size:.92rem}
+.btn:hover{background:var(--accent);text-decoration:none}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn.alt:hover{background:var(--ink);color:#fff}
+.hero{padding:56px 0 40px}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;font-weight:800;color:var(--accent);margin-bottom:14px}
+h1{font-size:clamp(2.1rem,7vw,4rem);line-height:1.04;letter-spacing:-.03em;font-weight:850}
+h1 em{font-style:normal;color:var(--accent)}
+.lede{margin:20px 0 8px;font-size:1.12rem;color:var(--muted);max-width:640px}
+.hero .cta{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px}
+.chips{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--ink);border-radius:999px;padding:5px 13px;font-size:.82rem;font-weight:650}
+.proof{display:grid;grid-template-columns:1fr;gap:12px;margin:34px 0 6px}
+.stat{background:var(--ink);color:#fff;border-radius:16px;padding:20px}
+.stat b{display:block;font-size:1.7rem;letter-spacing:-.02em;color:#ffb59d}
+.stat span{font-size:.88rem;color:#e8e2d4}
+section{padding:52px 0 8px}
+h2{font-size:clamp(1.6rem,5vw,2.3rem);letter-spacing:-.025em;line-height:1.12;margin-bottom:10px}
+.sub{color:var(--muted);max-width:680px;margin-bottom:26px}
+.case{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 22px;margin-bottom:20px;box-shadow:0 2px 14px rgba(20,19,16,.05)}
+.case .tag{display:inline-block;background:var(--accent2);color:#fff;font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:12px}
+.case h3{font-size:1.45rem;letter-spacing:-.02em;margin-bottom:6px}
+.case .handle{font-weight:700;margin-bottom:16px}
+.case h4{font-size:.78rem;text-transform:uppercase;letter-spacing:.13em;color:var(--accent);margin:18px 0 6px}
+.case p,.case li{color:#33302a}
+.case ul{padding-left:20px}
+.slot{background:var(--slot);border:1.5px dashed var(--slotline);border-radius:12px;padding:14px 16px;margin-top:8px;font-size:.94rem}
+.slot b{color:#8a6500}
+.posts{display:grid;grid-template-columns:1fr;gap:10px;margin-top:10px}
+.post{display:flex;justify-content:space-between;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-weight:650;color:var(--ink);background:#fdfbf7}
+.post small{color:var(--muted);font-weight:500}
+.post:hover{border-color:var(--accent);text-decoration:none}
+.grid{display:grid;grid-template-columns:1fr;gap:16px}
+.mini{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.mini h3{font-size:1.15rem;margin-bottom:8px;letter-spacing:-.01em}
+.mini p{color:var(--muted);font-size:.96rem}
+.steps{counter-reset:s;display:grid;grid-template-columns:1fr;gap:14px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 20px 20px 64px;position:relative}
+.step::before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:18px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.step h3{font-size:1.05rem;margin-bottom:4px}
+.step p{color:var(--muted);font-size:.95rem}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;font-size:.92rem}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line)}
+th{background:var(--ink);color:#fff;font-size:.78rem;text-transform:uppercase;letter-spacing:.1em}
+td.slotcell{background:var(--slot);color:#8a6500;font-weight:650}
+.web{display:grid;grid-template-columns:1fr;gap:16px}
+.site{border-radius:18px;padding:24px;color:#fff;background:linear-gradient(135deg,#14532d,#1d7a44)}
+.site.two{background:linear-gradient(135deg,#7c2d12,#e4572e)}
+.site.three{background:linear-gradient(135deg,#1e293b,#475569)}
+.site h3{font-size:1.3rem;margin-bottom:6px}
+.site p{color:rgba(255,255,255,.88);font-size:.95rem;margin-bottom:14px}
+.site a{color:#fff;font-weight:800;border-bottom:2px solid rgba(255,255,255,.6)}
+.contact{background:var(--ink);color:#fff;border-radius:24px;padding:38px 26px;margin:52px 0 60px;text-align:left}
+.contact h2{color:#fff}
+.contact p{color:#ddd6c6;max-width:560px;margin-bottom:22px}
+.contact .btn{background:var(--accent)}
+footer{border-top:1px solid var(--line);padding:22px 0 34px;color:var(--muted);font-size:.88rem;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
+@media(min-width:720px){
+ .nav nav{display:flex}
+ .proof{grid-template-columns:repeat(3,1fr)}
+ .grid,.web{grid-template-columns:repeat(2,1fr)}
+ .posts{grid-template-columns:repeat(2,1fr)}
+ .steps{grid-template-columns:repeat(2,1fr)}
+ .hero{padding:84px 0 48px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#top">Jephthah<span>.</span>Olakanmi</a>
+<nav><a href="#tiktok">TikTok</a><a href="#instagram">Instagram</a><a href="#analytics">Analytics</a><a href="#websites">Websites</a></nav>
+<a class="btn" href="mailto:jefferyolakanmi18@gmail.com">Hire me</a>
+</div></header>
+
+<main class="wrap" id="top">
+<div class="hero">
+<p class="eyebrow">Social Media Manager · Remote, Nigeria</p>
+<h1>I plan, post and improve social content that people <em>actually watch.</em></h1>
+<p class="lede">I'm Jephthah Olakanmi — a social media manager and website designer. I run TikTok and Instagram accounts day to day: planning content, writing captions, posting to schedule, keeping the brand consistent, and using watch time and engagement to decide what to make next.</p>
+<div class="cta">
+<a class="btn" href="#tiktok">See my social work</a>
+<a class="btn alt" href="mailto:jefferyolakanmi18@gmail.com">jefferyolakanmi18@gmail.com</a>
+</div>
+<div class="chips">
+<span class="chip">TikTok management</span><span class="chip">Instagram management</span>
+<span class="chip">Content planning</span><span class="chip">Captions &amp; hooks</span>
+<span class="chip">Posting schedules</span><span class="chip">Community</span>
+<span class="chip">Analytics &amp; iteration</span><span class="chip">Website design</span>
+</div>
+<div class="proof">
+<div class="stat"><b>45,375</b><span>Instagram followers on @thebodymagicng, the wellness brand account I run (checked 17 Dec 2026)</span></div>
+<div class="stat"><b>6 posts / day</b><span>Feyolashairhub TikTok series — 6 posts published in one day, 30 minutes apart, no duplicates (24 Dec 2026)</span></div>
+<div class="stat"><b>3 years</b><span>Design experience behind every post — brand colour, logo and layout kept consistent across platforms</span></div>
+</div>
+</div>
+
+<section id="tiktok">
+<p class="eyebrow">TikTok case studies</p>
+<h2>Accounts I run, and the thinking behind the posts</h2>
+<p class="sub">Each case study shows what I did, the creative decision behind it, the watch-time evidence, and the next creative decision that evidence leads to.</p>
+
+<article class="case">
+<span class="tag">TikTok + Instagram · Wellness brand</span>
+<h3>The Body Magic</h3>
+<p class="handle"><a href="https://www.tiktok.com/@thebodymagicng" target="_blank" rel="noopener">@thebodymagicng on TikTok</a> · <a href="https://www.instagram.com/thebodymagicng" target="_blank" rel="noopener">Instagram — 45,375 followers</a></p>
+<h4>What I did</h4>
+<p>I run this weight-gain / wellness brand's social presence: planning the content, writing captions and posting to schedule. I built a daily Instagram → TikTok cross-posting workflow so one piece of content works on both platforms, and I maintain the brand colour and logo on every post using real product photos — never stock lookalikes.</p>
+<h4>Creative decision</h4>
+<p>Consistency over novelty: the same brand colours, logo placement and real photos on every post, so the account is recognisable in the feed within a second — the first thing a scrolling viewer needs before they decide to keep watching.</p>
+<h4>Watch time &amp; analytics</h4>
+<div class="slot"><b>Watch time: [Jeffery to confirm]</b> — average watch time and completion rate for recent @thebodymagicng TikToks to be added here, alongside saves, shares and profile visits per post.</div>
+<h4>Next creative decision</h4>
+<p>Read the retention curve before making the next batch: if viewers drop in the first 2 seconds, the result/hook moves to frame one; if they watch through but don't save or share, the caption and call-to-action get reworked first. One variable changes at a time so the result means something.</p>
+</article>
+
+<article class="case">
+<span class="tag">TikTok · Content planning &amp; scheduling</span>
+<h3>Pony Sensation</h3>
+<p class="handle"><a href="https://www.tiktok.com/@ponysensation_" target="_blank" rel="noopener">@ponysensation_ on TikTok</a></p>
+<h4>What I did</h4>
+<p>I plan the content for @ponysensation_, write the captions and post to a set schedule — so the account publishes consistently instead of in bursts, and every post goes out with a caption written for the platform, not copied from elsewhere.</p>
+<h4>Creative decision</h4>
+<p>Schedule-first planning: content is planned ahead around a posting rhythm, which leaves room to react to what's performing instead of scrambling for something to post. Captions carry the hook and the call-to-action; the video carries the proof.</p>
+<h4>Watch time &amp; analytics</h4>
+<div class="slot"><b>Watch time: [Jeffery to confirm]</b> — average watch time, completion rate and best-performing post for @ponysensation_ to be added here.</div>
+<h4>Next creative decision</h4>
+<p>Take the strongest-retention post as the template for the next series — same opening structure, new product angle — and compare its watch time against the original before scaling the format.</p>
+</article>
+
+<article class="case">
+<span class="tag">TikTok series · 24 Dec 2026</span>
+<h3>Feyolashairhub — sneakers series</h3>
+<p class="handle"><a href="https://www.tiktok.com/@feyolashairhub" target="_blank" rel="noopener">@feyolashairhub on TikTok</a></p>
+<h4>What I did</h4>
+<p>Published a 6-post sneakers series in a single day, sourced from @kicksclosett: exact captions carried over, posts spaced 30 minutes apart, every post checked so nothing was duplicated. All six are live:</p>
+<div class="posts">
+<a class="post" href="https://www.tiktok.com/@feyolashairhub/photo/7722865201883778325" target="_blank" rel="noopener">Series post 1 <small>Watch on TikTok ↗</small></a>
+<a class="post" href="https://www.tiktok.com/@feyolashairhub/photo/7722873839926955285" target="_blank" rel="noopener">Series post 2 <small>Watch on TikTok ↗</small></a>
+<a class="post" href="https://www.tiktok.com/@feyolashairhub/photo/7722886704117370118" target="_blank" rel="noopener">Series post 3 <small>Watch on TikTok ↗</small></a>
+<a class="post" href="https://www.tiktok.com/@feyolashairhub/photo/7587328749914664213" target="_blank" rel="noopener">Series post 4 <small>Watch on TikTok ↗</small></a>
+<a class="post" href="https://www.tiktok.com/@feyolashairhub/photo/7722924192995233031" target="_blank" rel="noopener">Series post 5 <small>Watch on TikTok ↗</small></a>
+<a class="post" href="https://www.tiktok.com/@feyolashairhub/photo/7722924242366418228" target="_blank" rel="noopener">Series post 6 <small>Watch on TikTok ↗</small></a>
+</div>
+<h4>Creative decision</h4>
+<p>A spaced series instead of a dump: 30-minute gaps give each post its own chance in the feed, and exact captions keep the proven wording intact while the account builds its own audience around the format.</p>
+<h4>Watch time &amp; analytics</h4>
+<div class="slot"><b>Watch time: [Jeffery to confirm]</b> — per-post views, average watch time and completion for posts 1–6 to be added here, so the strongest slot in the series is visible at a glance.</div>
+<h4>Next creative decision</h4>
+<p>Compare the six posts against each other — same format, same day — and lead the next series with whichever opening held viewers longest, at the time slot that performed best.</p>
+</article>
+</section>
+
+<section id="instagram">
+<p class="eyebrow">Instagram</p>
+<h2>Instagram, run with the same discipline</h2>
+<p class="sub">Brand accounts and my own design feed — planned, captioned and posted to schedule, with the brand identity held steady across every post.</p>
+<div class="grid">
+<div class="mini"><h3>@thebodymagicng — 45,375 followers</h3><p>The wellness brand's Instagram (checked 17 Dec 2026) feeds the daily cross-post workflow into TikTok: real photos, brand colour and logo maintained, captions written per post. <a href="https://www.instagram.com/thebodymagicng" target="_blank" rel="noopener">View account ↗</a></p>
+<div class="slot"><b>Engagement: [Jeffery to confirm]</b> — average likes, comments, saves and reach per post to be added here.</div></div>
+<div class="mini"><h3>@jephthahhart — design &amp; marketing feed</h3><p>My own Instagram for website design, social media and digital marketing posts — where I test layouts, colours and hooks on my own account before using them for a brand. <a href="https://www.instagram.com/jephthahhart" target="_blank" rel="noopener">View account ↗</a></p>
+<div class="slot"><b>Best post: [Jeffery to confirm]</b> — highest-reach @jephthahhart post and what made it work, to be added here.</div></div>
+</div>
+</section>
+
+<section id="planning">
+<p class="eyebrow">Planning &amp; community</p>
+<h2>How the week actually runs</h2>
+<p class="sub">Consistency is a system, not a mood. This is the workflow behind the accounts above.</p>
+<div class="steps">
+<div class="step"><h3>Plan the content</h3><p>Topics and formats planned ahead around the brand — what to post, in what order, and why — instead of deciding on the day.</p></div>
+<div class="step"><h3>Write captions &amp; hooks</h3><p>Every post gets a caption written for its platform: a clear hook, the point of the post, and one call-to-action.</p></div>
+<div class="step"><h3>Post to schedule</h3><p>Posts go out on a set rhythm — daily cross-posting for Body Magic, spaced series posts for Feyolashairhub — and duplicates are checked before anything publishes.</p></div>
+<div class="step"><h3>Look after the community</h3><p>Comments and messages checked, questions answered in the brand's voice, and recurring questions fed back into the next content plan.</p></div>
+</div>
+</section>
+
+<section id="analytics">
+<p class="eyebrow">Analytics &amp; improvement</p>
+<h2>Watch time decides the next edit</h2>
+<p class="sub">I don't guess what to make next. Each post is reviewed on the numbers that show whether people actually watched — then one thing changes in the next creative.</p>
+<div class="steps">
+<div class="step"><h3>Measure retention first</h3><p>Average watch time and completion rate show whether the hook worked. Views alone don't — a view that leaves in one second taught the algorithm the wrong lesson.</p></div>
+<div class="step"><h3>Check intent signals</h3><p>Saves and shares mean the post was worth keeping or passing on; profile visits and follows mean it made someone curious about the brand.</p></div>
+<div class="step"><h3>Change one variable</h3><p>Hook, opening frame, caption or posting time — one change per iteration, so when watch time moves, I know what moved it.</p></div>
+<div class="step"><h3>Repeat what held attention</h3><p>The best-retention format becomes the template for the next series, tested again rather than assumed.</p></div>
+</div>
+<div style="overflow-x:auto;margin-top:22px">
+<table>
+<tr><th>Post</th><th>Views</th><th>Avg. watch time</th><th>Completion</th><th>Next decision</th></tr>
+<tr><td>@thebodymagicng — recent TikTok</td><td class="slotcell">[Jeffery to confirm]</td><td class="slotcell">[Jeffery to confirm]</td><td class="slotcell">[Jeffery to confirm]</td><td>Hook / caption / timing — based on retention</td></tr>
+<tr><td>@ponysensation_ — best post</td><td class="slotcell">[Jeffery to confirm]</td><td class="slotcell">[Jeffery to confirm]</td><td class="slotcell">[Jeffery to confirm]</td><td>Use as next series template</td></tr>
+<tr><td>@feyolashairhub — series best of 6</td><td class="slotcell">[Jeffery to confirm]</td><td class="slotcell">[Jeffery to confirm]</td><td class="slotcell">[Jeffery to confirm]</td><td>Lead next series with this opening + slot</td></tr>
+</table>
+</div>
+</section>
+
+<section id="websites">
+<p class="eyebrow">Also: website design</p>
+<h2>Websites that match the social presence</h2>
+<p class="sub">Three years of design experience, applied to premium website redesigns for small brands — so the link in bio lands somewhere as good as the feed.</p>
+<div class="web">
+<div class="site"><h3>Modelim Bruxelles</h3><p>Premium redesign for a Brussels fashion boutique — trilingual (FR / EN / NL), light, editorial layout.</p><a href="https://modelim-bruxelles-redesign.vercel.app" target="_blank" rel="noopener">View live site ↗</a></div>
+<div class="site two"><h3>Soothing Moments In Life</h3><p>Premium botanical redesign concept for a wellness brand — calm typography, soft colour, mobile-first.</p><a href="https://soothing-moments-in-life-redesign.vercel.app/" target="_blank" rel="noopener">View live site ↗</a></div>
+<div class="site three"><h3>Concept redesigns</h3><p>Redesign concepts including Sweet Bakehouse, Affordable Hosiery and BOW — layout, colour and typography systems for small retail brands.</p></div>
+<div class="mini"><h3>What I can do for your brand</h3><p>TikTok &amp; Instagram management · content planning &amp; captions · posting schedules · community replies · analytics reviews with clear next steps · website design &amp; redesign.</p></div>
+</div>
+</section>
+
+<div class="contact" id="contact">
+<p class="eyebrow" style="color:#ffb59d">Let's work together</p>
+<h2>Need someone to run your socials properly?</h2>
+<p>I'm Jephthah Olakanmi, a social media manager and website designer working remotely from Nigeria. Tell me about your brand and I'll reply with how I'd plan your first month of content.</p>
+<a class="btn" href="mailto:jefferyolakanmi18@gmail.com">Email jefferyolakanmi18@gmail.com</a>
+</div>
+</main>
+<footer class="wrap"><span>© Jephthah Olakanmi — Social Media Manager &amp; Website Designer</span><span>Remote · Nigeria</span></footer>
+</body>
+</html>
